@@ -199,9 +199,3 @@ export class App {
     #camera;
     #objects = [];
 };
-
-console.log("init")
-
-var app = new App()
-app.Init()
-app.Run()
